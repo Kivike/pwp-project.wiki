@@ -53,6 +53,8 @@ You can get a maximum of 7.5 points after completing this Chapter. More detailed
 
 <bloquote>
 
+Scores are always saved to an active game. When a game is started, and active game has to be created. A game can have an optional game type, which can extend and limit ways the API can be used for that game. When creating an a game, players are be assigned to it. Players are also stored as entities and can be searched for with the API. Once a game is finished, the game is moved to archive, where its scores can no longer be updated, but the data can be accessed as read-only. Games can be found based on a date range or by player.
+
 Describe the Web API briefly and comment which is the main functionality that it exposes to clients. Focus in the Web API not in the application which is using this API. Take into account that in the end, a WEB API is an encapsualted functionality as well as the interface to access that functionality. This section CANNOT include a description of an application or client that uses the API.  
 
 Justify also why you want to implement this API. Comment why a developer would like to integrate this API into their application. Try to "sell" the API to your potential customers.
@@ -105,7 +107,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 <bloquote>
 * Game (active)
-* Game (history)
+* Game (archived)
 * Game type/name
 * Player
 * Score
