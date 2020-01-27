@@ -10,6 +10,9 @@
 </summary>
 
 <bloquote>
+Game score API provides a way for tracking and storing scores of any traditional game, such as card games or board games, which do not use digital scoring inherently. The API can be used to track scores real-time, or to simply store the end result of a game. The API can be extended to support games with more complex scoring methods. Past game history can be fetched via the API.
+
+
 This chapter must provide a good overview of the Web API that your group is going to develop during the course. You should not focus in implementation aspects such as database structure,  interfaces or the request/responses formats. We recommend that you look into existing APIs (see Related work below) before writing the description for your own API.
 
 In this Chapter you must describe JUST the RESTful API, NOT THE CLIENT. Remember that client and Web API should be totally decoupled.
@@ -206,6 +209,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 2.5 points)</strong>
 </summary>
+
+https://github.com/chdprimary/bowling-rest-api
 
 <bloquote>
 You can get a maximum of <strong>2.5 points</strong> in this secton:
