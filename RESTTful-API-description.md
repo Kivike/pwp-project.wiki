@@ -104,6 +104,12 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 </summary>
 
 <bloquote>
+* Game (active)
+* Game (history)
+* Game type/name
+* Player
+* Score
+
 <strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users. This section will be used in Deadline 3 to generate the list of resources. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
 
 A description of the main concepts for the Forum API could be: 
