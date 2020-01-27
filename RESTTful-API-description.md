@@ -10,8 +10,6 @@
 </summary>
 
 <bloquote>
-Game score API provides a way for tracking and storing scores of any traditional game, such as card games or board games, which do not use digital scoring inherently. The API can be used to track scores real-time, or to simply store the end result of a game. The API can be extended to support games with more complex scoring methods. Past game history can be fetched via the API.
-
 
 This chapter must provide a good overview of the Web API that your group is going to develop during the course. You should not focus in implementation aspects such as database structure,  interfaces or the request/responses formats. We recommend that you look into existing APIs (see Related work below) before writing the description for your own API.
 
@@ -52,8 +50,6 @@ You can get a maximum of 7.5 points after completing this Chapter. More detailed
 </summary>
 
 <bloquote>
-
-Scores are always saved to an active game. When a game is started, and active game has to be created. A game can have an optional game type, which can extend and limit ways the API can be used for that game. When creating an a game, players are be assigned to it. Players are also stored as entities and can be searched for with the API. Once a game is finished, the game is moved to archive, where its scores can no longer be updated, but the data can be accessed as read-only. Games can be found based on a date range or by player.
 
 Describe the Web API briefly and comment which is the main functionality that it exposes to clients. Focus in the Web API not in the application which is using this API. Take into account that in the end, a WEB API is an encapsualted functionality as well as the interface to access that functionality. This section CANNOT include a description of an application or client that uses the API.  
 
@@ -98,6 +94,10 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 :pencil2: *Write here your description*
 
+Game score API provides a way for tracking and storing scores of any traditional game, such as card games or board games, which do not use digital scoring inherently. The API can be used to track scores real-time, or to simply store the end result of a game. The API can be extended to support games with more complex scoring methods. Past game history can be fetched via the API.
+
+Scores are always saved to an active game. When a game is started, and active game has to be created. A game can have an optional game type, which can extend and limit ways the API can be used for that game. When creating an a game, players are be assigned to it. Players are also stored as entities and can be searched for with the API. Once a game is finished, the game is moved to archive, where its scores can no longer be updated, but the data can be accessed as read-only. Games can be found based on a date range or by player.
+
 ## Main concepts and relations
 ---
 <details>
@@ -106,11 +106,6 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 </summary>
 
 <bloquote>
-* Game (active)
-* Game (archived)
-* Game type/name
-* Player
-* Score
 
 <strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users. This section will be used in Deadline 3 to generate the list of resources. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
 
@@ -151,6 +146,11 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: *Write here your text and draw the diagram*
+* Game (active)
+* Game (archived)
+* Game type/name
+* Player
+* Score
 
 
 
