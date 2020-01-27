@@ -192,7 +192,14 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 :pencil2: *Write here your text*
+### Client one: A mobile application
 
+The first client could be a mobile application that could be used in real time to track the progress of e.g. a card game.
+The application would create a new active game by using Game Score API. Players could be added to the game with the help of the application and then the points round by round/per game could be tracked easily with a couple of touches.
+
+### Client two: a desktop client
+
+A desktop client could be used to track more complicated games, like e.g. board game/role playing game sessions that span over multiple sessions - the players do not have to remember all the details about the state of the game/or carry a notebook. 
 
 
 ## Related work
