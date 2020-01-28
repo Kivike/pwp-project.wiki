@@ -250,11 +250,10 @@ Amazon GameOn Game API is the API used by games for GameOn competitions. It allo
 Most GameOn Game API actions require an active session ID and key. The client (player) can get this by first registering their device with the API, which gives the user access to a unique player token. This player token is then used when authenticating the client with the API server, which responds with a session key, its expiration date and session ID. After acquiring the session key and ID, the client can get a list of tournaments. This list can be filtered to fit the client’s needs with optional parameters. Client can then get more information about a specific tournament, or directly enter a tournament which automatically places them into a match. 
 
 
-When placed into a match, the client can e.g. submit a score, access the match’s leaderboard or re-enter a match if it allows for multiple tries. All this is match ID specific, different match IDs point to different matches. 
+When placed into a match, the client can e.g. submit a score, access the match’s leaderboard or re-enter a match if it allows for multiple tries. All this is match ID specific, different match IDs point to different matches. Tournament information can include prizes. Extra information on prizes can be retrieved with a prize ID. 
 
 
-The API is CRUD RESTful, with the client utilising HTTP operations to access the servers services. Server does not keep a state for the client, instead session key and ID are sent by the client for most API requests.
-
+The API is CRUD RESTful, with the client utilising HTTP operations to access the servers services. Server does not keep a state for the client, instead session key and ID are sent by the client for most API requests. The API does not utilize hypermedia controls, as using it requires the client to know how to use keys and IDs provided by the server.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
