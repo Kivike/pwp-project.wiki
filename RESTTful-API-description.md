@@ -98,6 +98,8 @@ Game Score API provides a way for tracking and storing scores of any traditional
 
 Scores are always saved to an active game. When a game is started, an active game has to be created. A game can have an optional game type, which can extend and limit ways the API can be used for that game. When creating a game, players have to be assigned to it. Players are also stored as entities and can be searched for with the API. Once a game is finished, the game is moved to archive, where its scores can no longer be updated, but the data can be accessed as read-only. Games can be found based on a date range or by player.
 
+The API enables clients to e.g. keep track of the board game/card game statistics of a friend group or save the state of a longer game session. 
+
 ## Main concepts and relations
 ---
 <details>
