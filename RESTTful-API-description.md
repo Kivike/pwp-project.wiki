@@ -94,9 +94,9 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 :pencil2: *Write here your description*
 
-Game score API provides a way for tracking and storing scores of any traditional game, such as card games or board games, which do not use digital scoring inherently. The API can be used to track scores real-time, or to simply store the end result of a game. The API can be extended to support games with more complex scoring methods. Past game history can be fetched via the API.
+Game Score API provides a way for tracking and storing scores of any traditional game, such as card games or board games, which do not use digital scoring inherently. The API can be used to track scores real-time, or to simply store the end result of a game. The API can be extended to support games with more complex scoring methods. Past game history can be fetched via the API.
 
-Scores are always saved to an active game. When a game is started, and active game has to be created. A game can have an optional game type, which can extend and limit ways the API can be used for that game. When creating an a game, players are be assigned to it. Players are also stored as entities and can be searched for with the API. Once a game is finished, the game is moved to archive, where its scores can no longer be updated, but the data can be accessed as read-only. Games can be found based on a date range or by player.
+Scores are always saved to an active game. When a game is started, an active game has to be created. A game can have an optional game type, which can extend and limit ways the API can be used for that game. When creating a game, players have to be assigned to it. Players are also stored as entities and can be searched for with the API. Once a game is finished, the game is moved to archive, where its scores can no longer be updated, but the data can be accessed as read-only. Games can be found based on a date range or by player.
 
 ## Main concepts and relations
 ---
@@ -192,14 +192,18 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 :pencil2: *Write here your text*
-### Client one: A mobile application
+### Client one: A mobile application for real time scores
 
 The first client could be a mobile application that could be used in real time to track the progress of e.g. a card game.
-The application would create a new active game by using Game Score API. Players could be added to the game with the help of the application and then the points round by round/per game could be tracked easily with a couple of touches.
+The application would create a new active game by using Game Score API. Players could be added to the game with the help of the application and then the points round by round/per game could be tracked easily with a couple of touches. By archiving the games game history could also be tracked.
 
-### Client two: a desktop client
+### Client two: a desktop client for saving complicated games
 
-A desktop client could be used to track more complicated games, like e.g. board game/role playing game sessions that span over multiple sessions - the players do not have to remember all the details about the state of the game/or carry a notebook. 
+A desktop client could be used to track more complicated games, like e.g. board game/role playing game sessions that span over multiple sessions - the players do not have to remember all the details about the state of the game/or carry a notebook. The client could be used to create a custom game type the state of which could be then saved when the game session ends by using the API. 
+
+### Client three: A card game video game
+
+A card game video game on a computer (multiplayer or singleplayer) could use the API to keep track of the game history. The game could save game history and display it to the user (e.g. high scores) by using the API.
 
 
 ## Related work
