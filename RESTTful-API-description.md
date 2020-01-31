@@ -229,7 +229,6 @@ The purpose of this task is to get more familiar with what an API is. This will 
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 2.5 points)</strong>
 </summary>
 
-https://github.com/chdprimary/bowling-rest-api
 
 <bloquote>
 You can get a maximum of <strong>2.5 points</strong> in this secton:
@@ -247,17 +246,24 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+
 https://developer.amazon.com/docs/gameon/game-api-ref.html
-Amazon GameOn Game API is the API used by games for GameOn competitions. It allows players to enter tournaments and matches, get information on those tournaments or matches, modify attributes of matches, tournaments and players, and claim prizes. 
 
-Most GameOn Game API actions require an active session ID and key. The client (player) can get this by first registering their device with the API, which gives the user access to a unique player token. This player token is then used when authenticating the client with the API server, which responds with a session key, its expiration date and session ID. After acquiring the session key and ID, the client can get a list of tournaments. This list can be filtered to fit the client’s needs with optional parameters. Client can then get more information about a specific tournament, or directly enter a tournament which automatically places them into a match. 
+Amazon GameOn Game API is the API used by games for GameOn competitions. It allows players to enter tournaments and matches, get information on those tournaments or matches, modify attributes of matches, tournaments and players, and claim prizes.
 
+Most GameOn Game API actions require an active session ID and key. The client (player) can get this by first registering their device with the API, which gives the user access to a unique player token. This player token is then used when authenticating the client with the API server, which responds with a session key, its expiration date and session ID. After acquiring the session key and ID, the client can get a list of tournaments. This list can be filtered to fit the client’s needs with optional parameters. Client can then get more information about a specific tournament, or directly enter a tournament which automatically places them into a match.
 
-When placed into a match, the client can e.g. submit a score, access the match’s leaderboard or re-enter a match if it allows for multiple tries. All this is match ID specific, different match IDs point to different matches. Tournament information can include prizes. Extra information on prizes can be retrieved with a prize ID. 
+When placed into a match, the client can e.g. submit a score, access the match’s leaderboard or re-enter a match if it allows for multiple tries. All this is match ID specific, different match IDs point to different matches. Tournament information can include prizes. Extra information on prizes can be retrieved with a prize ID.
+Overall it is important for the client to keep track of keys and IDs, as the API does not accept requests if they are missing. Client should be built with that in mind.
 
+The API is RESTful, with the client utilising HTTP operations to access the server’s services. Server does not keep a state for the client, instead session key and ID are sent by the client for most API requests. The API does not utilize hypermedia controls, as using it requires the client to know how to use keys and IDs provided by the server.
 
-The API is CRUD RESTful, with the client utilising HTTP operations to access the servers services. Server does not keep a state for the client, instead session key and ID are sent by the client for most API requests. The API does not utilize hypermedia controls, as using it requires the client to know how to use keys and IDs provided by the server.
+Amazon GameOn Game API is used by Beach Buggy Racing 2 for tournaments. The developer behind the game Vector Unit Inc also says that weekly tournaments are now an important retention and engagement mechanic. The game client is closed source, but we can guess that the developers use related Admin API to create those tournaments, and that the client joins the tournaments and matches through GameOn Game API. 
+
+Additional related API can be seen here: https://github.com/chdprimary/bowling-rest-api
+It is an API made for flask, used for keeping track of bowling game scores.
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
