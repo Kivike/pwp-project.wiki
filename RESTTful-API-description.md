@@ -96,8 +96,10 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 Game Score API provides a way for tracking and storing scores of any traditional game, such as card games or board games, which do not use digital scoring inherently. The API can be used to track scores real-time, or to simply store the end result of a game. The API can be extended to support games with more complex scoring methods. Past game history can be fetched via the API.
 
-Scores are always saved to an active game. When a game is started, an active game has to be created. A game can have an optional game type, which can extend and limit ways the API can be used for that game. When creating a game, players have to be assigned to it. Players are also stored as entities and can be searched for with the API. Once a game is finished, the game archived, and its scores can no longer be updated, but the data can be accessed as read-only. Score leaderboard can be used to check the how each player has done in each game type.
-The API enables clients to e.g. keep track of the board game/card game statistics of a friend group or save the state of a longer game session. 
+Scores are always saved to an active game. When a game is started, an active game has to be created by a player, which is marked as the host of the game. When creating a game, players have to be assigned to it. Players are also stored as entities and can be searched for with the API. While the game is active, scores can be set for each player. By default only the host can control the score of the game, but host can also add and deny permissions. A game can have an optional game type, which can extend and limit ways the API can be used for that game. Once a game is finished, the game archived, and its scores can no longer be updated, but the data can be accessed as read-only.  Score leaderboard can be used to check the how each player has done in each game type. 
+The API enables clients to e.g. keep track of the board game/card game statistics of a friend group or save the state of a longer game session.
+
+API can be utilized for any kind of game or app, that needs to keep track of scores.
 
 ## Main concepts and relations
 ---
