@@ -146,13 +146,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
-* Game (active)
-* Game (archived)
-* Game type/name
-* Player
-* Score
-
+Each game has a name and is linked to players. Game type defines limits for how many players can be linked, and optional maximum score, which caused game to end. Game type can also deifne maximum round count, which triggers game to end. Game has status that defines if it is active or ended. Game has player score assigned for each linked player. Leaderboard has player, game name, and total wins and losses, and win ratio. Leaderboard data is based on ended games and player scores.
 
 
 ## API uses
