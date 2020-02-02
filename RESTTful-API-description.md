@@ -264,6 +264,7 @@ It is an API made for flask, used for keeping track of bowling game scores.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
+|:------: |:----------:|:----------------:|
 |API description|Roope Rajala|1 h|
 |Main concepts and relations|Roope Rajala|3 h| 
 |||| 
