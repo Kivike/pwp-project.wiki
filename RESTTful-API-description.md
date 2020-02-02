@@ -266,7 +266,7 @@ It is an API made for flask, used for keeping track of bowling game scores.
 |:------: |:----------:|:----------------:|
 |API description|Roope Rajala|1 h|
 |Main concepts and relations|Roope Rajala|3 h| 
-|||| 
-|||| 
+|Setting up the wiki, formatting & API uses|Julius Hekkala|2h| 
+|Related work|Otto Poikajärvi|3h| 
 |||| 
 |||| 
