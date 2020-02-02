@@ -148,7 +148,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 Each game has a name and is linked to players. One of those player's is marked as a host. A game can have any number of
 permissions for accessing the API. Game type defines limits for how many players can be linked, and optional maximum score, which caused game to end. Game type can also define maximum round count, which triggers game to end. Game has status that defines if it is active or ended. Game has player score assigned for each linked player. Leaderboard row has player, game name, and total wins and losses, and win ratio. Tournaments consist of multiple games, and the amount of players and games depends on tournament type.
 
-![](https://i.gyazo.com/678dd8791990d0173009297aee9419b3.png)
+![](https://i.gyazo.com/fdf6819ded6fe742c3d3b368e21d927f.png)
 
 ## API uses
 ---
