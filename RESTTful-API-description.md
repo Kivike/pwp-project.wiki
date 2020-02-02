@@ -51,7 +51,7 @@ You can get a maximum of 7.5 points after completing this Chapter. More detailed
 
 <bloquote>
 
-Describe the Web API briefly and comment which is the main functionality that it exposes to clients. Focus in the Web API not in the application which is using this API. Take into account that in the end, a WEB API is an encapsualted functionality as well as the interface to access that functionality. This section CANNOT include a description of an application or client that uses the API.  
+Describe the Web API briefly and comment which is the main functionality that it exposes to clients. Focus in the Web API not in the application which is using this API. Take into account that in the end, a WEB API is an encapsualted functionality as well as the interface to access that functionality. This section CANNOT include a description of an application or client that uses the API.
 
 Justify also why you want to implement this API. Comment why a developer would like to integrate this API into their application. Try to "sell" the API to your potential customers.
 
@@ -94,14 +94,11 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 :pencil2: *Write here your description*
 
-Game Score API provides a way for tracking and storing scores of any traditional game, such as card games or board games, which do not use digital scoring inherently. The API can be used to track scores real-time, or to simply store the end result of a game. The API can be extended to support games with more complex scoring methods. Past game history can be fetched via the API.
+Game Score API provides a way for tracking and storing scores of any traditional game, such as card games or board games, which do not use digital scoring inherently. The API can be used to track scores real-time, or to simply store the end result of a game. The API can be extended to support games with more complex scoring methods.
 
-Scores are always saved to an active game. When a game is started, an active game has to be created by a player, which is marked as the host of the game. When creating a game, players have to be assigned to it. Players are also stored as entities and can be searched for with the API. While the game is active, scores can be set for each player. By default only the host can control the score of the game, but host can also add and deny permissions. A game can have an optional game type, which can extend and limit ways the API can be used for that game. Once a game is finished, the game archived, and its scores can no longer be updated, but the data can be accessed as read-only.  Score leaderboard can be used to check the how each player has done in each game type. 
+When a game is started, an active game has to be created by a player, which is marked as the host of the game. When creating a game, players have to be assigned to it. Players are also stored as and can be searched for with the API. While the game is active, scores can be updated for each player. By default only the host can control the score of the game, but host can also add and deny permissions for other players. A game can have an optional game type, which can extend and limit ways the API can be used for that game. Once a game is finished, the game can still be found with the API. Score leaderboard can be used to check the how each player has done in each game type. The API also provides a way to arrange tournaments that consist of multiple games.
+ 
 The API enables clients to e.g. keep track of the board game/card game statistics of a friend group or save the state of a longer game session.
-
-Tournaments can be also be created with the API. They consist of multiple games, and the type of the tournament determines how the games are played out.
-
-API can be utilized for any kind of game or app that needs to keep track of scores.
 
 ## Main concepts and relations
 ---
@@ -149,7 +146,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 ---
 
 Each game has a name and is linked to players. One of those player's is marked as a host. A game can have any number of
-permissions for accessing the API. Game type defines limits for how many players can be linked, and optional maximum score, which caused game to end. Game type can also define maximum round count, which triggers game to end. Game has status that defines if it is active or ended. Game has player score assigned for each linked player. Leaderboard row has player, game name, and total wins and losses, and win ratio.
+permissions for accessing the API. Game type defines limits for how many players can be linked, and optional maximum score, which caused game to end. Game type can also define maximum round count, which triggers game to end. Game has status that defines if it is active or ended. Game has player score assigned for each linked player. Leaderboard row has player, game name, and total wins and losses, and win ratio. Tournaments consist of multiple games, and the amount of players and games depends on tournament type.
 
 ![](https://i.gyazo.com/678dd8791990d0173009297aee9419b3.png)
 
