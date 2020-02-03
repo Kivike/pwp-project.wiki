@@ -108,12 +108,47 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+Table: game
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|unsigned integer|not null|Game ID|unique|primary key|
+|status|integer|-|Game status|-|-| 
+|game_type_id|unsigned integer|not null|Game type ID|-|FK to gametype.id (SET NULL ON DELETE)|
+|host_id|unsigned integer|not null|
+
+Table: player
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|unsigned integer|not null|Player ID|unique|PK|
+|name|varchar|not null|Player name|unique|index|
+
+Table: player_score
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|unsigned integer|not null|Player score ID|unique|PK|
+|player_id|unsigned integer|not null|Player ID|-|FK to player.id|
+|score|double|-|-|-|
+|game_id|unsigned integer|not null|Game ID|-|FK to game.id|
+
+Table: leaderboard
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|unsigned integer|not null|Leaderboard row ID|unique|PK|
+|player_id|unsigned integer|not null|Player ID|-|index, unique index with game_id|
+|game_id|unsigned integer|not null|Game ID|-|index, unique index with player_id|
+|wins|unsigned integer|not null|Win count|-|-|
+|losses|unsigned integer|not null|Loss count|-|-|
+
+Table: permission
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|unsigned integer|not null|Permission ID|-|-|
+|key||||||
+|value||||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
