@@ -108,7 +108,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
-Table: game
+### Table: game
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -117,14 +117,14 @@ Table: game
 |game_type_id|unsigned integer|not null|Game type ID|-|FK to gametype.id (SET NULL ON DELETE)|
 |host_id|unsigned integer|not null|
 
-Table: player
+### Table: player
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|unsigned integer|not null|Player ID|unique|PK|
 |name|varchar|not null|Player name|unique|index|
 
-Table: player_score
+### Table: player_score
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -133,7 +133,14 @@ Table: player_score
 |score|double|-|-|-|
 |game_id|unsigned integer|not null|Game ID|-|FK to game.id|
 
-Table: leaderboard
+### Table: game_type
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|unsigned integer|not null|Game type ID|unique|PK|
+|name|varchar|not null|Game type name|unique|-|
+|max_players|unsigned integer|-|Max player count|-|
+
+### Table: leaderboard
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -143,12 +150,14 @@ Table: leaderboard
 |wins|unsigned integer|not null|Win count|-|-|
 |losses|unsigned integer|not null|Loss count|-|-|
 
-Table: permission
+### Table: permission
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|unsigned integer|not null|Permission ID|-|-|
-|key||||||
-|value||||||
+|game_id|unsigned integer|not null|Game ID|-|index|
+|key|varchar(255)|not null|Permission key|-|-|
+|value|varchar(255)||Permission value|-|-|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
