@@ -115,7 +115,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |id|unsigned integer|not null|Game ID|unique|primary key|
 |status|integer|-|Game status|-|-| 
 |game_type_id|unsigned integer|not null|Game type ID|-|FK to gametype.id (SET NULL ON DELETE)|
-|host_id|unsigned integer|not null|
+|host_id|unsigned integer|not null|Host player ID|-|FK to player.id (SET NULL ON DELETE)|
 
 ### Table: player
 
