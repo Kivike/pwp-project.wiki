@@ -112,52 +112,52 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer|not null|Game ID|unique|primary key|
-|status|integer|-|Game status|-|-| 
-|game_type_id|unsigned integer|not null|Game type ID|-|FK to gametype.id (SET NULL ON DELETE)|
-|host_id|unsigned integer|not null|Host player ID|-|FK to player.id (SET NULL ON DELETE)|
+|id|unsigned integer(10)|not null|Game ID|unique|primary key|
+|status|integer(1)|-|Game status|-|-| 
+|game_type_id|unsigned integer(10)|not null|Game type ID|-|FK to gametype.id (SET NULL ON DELETE)|
+|host_id|unsigned integer(10)|not null|Host player ID|-|FK to player.id (SET NULL ON DELETE)|
 
 ### Table: player
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer|not null|Player ID|unique|PK|
-|name|varchar|not null|Player name|unique|index|
+|id|unsigned integer(10)|not null|Player ID|unique|PK|
+|name|varchar(255)|not null|Player name|unique|index|
 
 ### Table: player_score
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer|not null|Player score ID|unique|PK|
-|player_id|unsigned integer|not null|Player ID|-|FK to player.id|
-|score|double|-|-|-|
-|game_id|unsigned integer|not null|Game ID|-|FK to game.id|
+|id|unsigned integer(10)|not null|Player score ID|unique|PK|
+|player_id|unsigned integer(10)|not null|Player ID|-|FK to player.id|
+|score|float(24)|-|-|-|
+|game_id|unsigned integer(10)|not null|Game ID|-|FK to game.id|
 
 ### Table: game_type
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer|not null|Game type ID|unique|PK|
-|name|varchar|not null|Game type name|unique|-|
-|max_players|unsigned integer|-|Max player count|-|
+|id|unsigned integer(10)|not null|Game type ID|unique|PK|
+|name|varchar(255)|not null|Game type name|unique|-|
+|max_players|unsigned integer(10)|-|Max player count|-|
 
 ### Table: leaderboard
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer|not null|Leaderboard row ID|unique|PK|
-|player_id|unsigned integer|not null|Player ID|-|index, unique index with game_id|
-|game_id|unsigned integer|not null|Game ID|-|index, unique index with player_id|
-|wins|unsigned integer|not null|Win count|-|-|
-|losses|unsigned integer|not null|Loss count|-|-|
+|id|unsigned integer(10)|not null|Leaderboard row ID|unique|PK|
+|player_id|unsigned integer(10)|not null|Player ID|-|index, unique index with game_id|
+|game_id|unsigned integer(10)|not null|Game ID|-|index, unique index with player_id|
+|wins|unsigned integer(10)|not null|Win count|-|-|
+|losses|unsigned integer(10)|not null|Loss count|-|-|
 
 ### Table: permission
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer|not null|Permission ID|-|-|
-|game_id|unsigned integer|not null|Game ID|-|index|
+|id|unsigned integer(10)|not null|Permission ID|-|-|
+|game_id|unsigned integer(10)|not null|Game ID|-|index|
 |key|varchar(255)|not null|Permission key|-|-|
-|value|varchar(255)||Permission value|-|-|
+|value|varchar(255)|-|Permission value|-|-|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
