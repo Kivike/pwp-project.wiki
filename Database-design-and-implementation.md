@@ -108,30 +108,31 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
-### Table: game
+### Table: Game
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer(10)|not null|Game ID|unique|primary key|
-|status|integer(1)|-|Game status|-|-| 
-|game_type_id|unsigned integer(10)|not null|Game type ID|-|FK to gametype.id (SET NULL ON DELETE)|
-|host_id|unsigned integer(10)|not null|Host player ID|-|FK to player.id (SET NULL ON DELETE)|
+|id|integer|-|Game ID|-|primary key|
+|status|integer|-|Game status|-|-| 
+|game_type_id|integer|not null|Game type ID|-|FK to game_type.id (SET NULL ON DELETE)|
+|host_id|integer|not null|Host player ID|-|FK to player.id (SET NULL ON DELETE)|
+|tournament_id|integer|not null|ID of Tournament|-|FK to tournament.id (SET NULL ON DELETE)|
 
-### Table: player
+### Table: Player
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer(10)|not null|Player ID|unique|PK|
+|id|integer|-|Player ID|-|PK|
 |name|varchar(255)|not null|Player name|unique|index|
 
-### Table: player_score
+### Table: PlayerScore
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer(10)|not null|Player score ID|unique|PK|
-|player_id|unsigned integer(10)|not null|Player ID|-|FK to player.id|
+|id|integer|-|Player score ID|-|PK|
+|player_id|integer|not null|Player ID|-|FK to player.id|
 |score|float(24)|-|-|-|
-|game_id|unsigned integer(10)|not null|Game ID|-|FK to game.id|
+|game_id|integer|not null|Game ID|-|FK to game.id|
 
 ### Table: game_type
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
