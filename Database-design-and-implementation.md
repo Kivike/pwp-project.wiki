@@ -108,7 +108,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
-### Table: Game
+### Table: game
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -118,26 +118,26 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |host_id|integer|not null|Host player ID|-|FK to player.id (SET NULL ON DELETE)|
 |tournament_id|integer|not null|ID of Tournament|-|FK to tournament.id (SET NULL ON DELETE)|
 
-### Table: Player
+### Table: player
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|Player ID|-|PK|
-|name|varchar(255)|not null|Player name|unique|index|
+|name|String(255)|not null|Player name|unique|index|
 
-### Table: PlayerScore
+### Table: player_score
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|Player score ID|-|PK|
 |player_id|integer|not null|Player ID|-|FK to player.id|
-|score|float(24)|-|-|-|
+|score|float|-|-|-|
 |game_id|integer|not null|Game ID|-|FK to game.id|
 
 ### Table: game_type
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer(10)|not null|Game type ID|unique|PK|
+|id|integer|not null|Game type ID|unique|PK|
 |name|String(255)|not null|Game type name|unique|-|
 |max_players|integer|-|Max player count|-|
 
