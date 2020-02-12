@@ -138,27 +138,34 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|unsigned integer(10)|not null|Game type ID|unique|PK|
-|name|varchar(255)|not null|Game type name|unique|-|
-|max_players|unsigned integer(10)|-|Max player count|-|
+|name|String(255)|not null|Game type name|unique|-|
+|max_players|integer|-|Max player count|-|
 
 ### Table: leaderboard
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer(10)|not null|Leaderboard row ID|unique|PK|
-|player_id|unsigned integer(10)|not null|Player ID|-|index, unique index with game_id|
-|game_id|unsigned integer(10)|not null|Game ID|-|index, unique index with player_id|
-|wins|unsigned integer(10)|not null|Win count|-|-|
-|losses|unsigned integer(10)|not null|Loss count|-|-|
+|id|integer|-|Leaderboard row ID|-|PK|
+|player_id|integer|not null|Player ID|unique|index|
+|game_type_id|integer|not null|Gametype ID|unique|index|
+|wins|integer|not null|Win count|-|-|
+|losses|integer|not null|Loss count|-|-|
 
 ### Table: permission
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|unsigned integer(10)|not null|Permission ID|-|-|
-|game_id|unsigned integer(10)|not null|Game ID|-|index|
-|key|varchar(255)|not null|Permission key|-|-|
-|value|varchar(255)|-|Permission value|-|-|
+|id|integer|-|Permission ID|-|Primary Key|
+|game_id|integer|not null|Game ID|-|index|
+|key|String(255)|not null|Permission key|-|-|
+|value|String(255)|-|Permission value|-|-|
+
+### Table: tournament
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|-|Permission ID|-|Primary Key|
+|name|String|not null|-|unique|-|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
