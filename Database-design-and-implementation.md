@@ -113,17 +113,22 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|Game ID|-|primary key|
-|status|integer|-|Game status|-|-| 
+|status|integer|-|Game status|Is the game live|-| 
 |game_type_id|integer|not null|Game type ID|-|FK to game_type.id (SET NULL ON DELETE)|
 |host_id|integer|not null|Host player ID|-|FK to player.id (SET NULL ON DELETE)|
 |tournament_id|integer|not null|ID of Tournament|-|FK to tournament.id (SET NULL ON DELETE)|
+|game_token|String(20)|not null|Token used to modify game|-|-|
+
+The game itself, one created for each game. Defines the game and links to its settings.
 
 ### Table: player
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|Player ID|-|PK|
-|name|String(255)|not null|Player name|unique|index|
+|name|VARCHAR(255)|not null|Player name|unique|index|
+
+Unique players, both machine readable id and human friendly name.
 
 ### Table: player_score
 
@@ -134,6 +139,8 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |score|float|-|-|-|
 |game_id|integer|not null|Game ID|-|FK to game.id|
 
+Scoreboard, links to a player and game. Can be used to see all players present in a game and their scores. 
+
 ### Table: game_type
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -141,24 +148,19 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |name|String(255)|not null|Game type name|unique|-|
 |max_players|integer|-|Max player count|-|
 
+Different games have different game_types. Can be used group different games together, as they were played with the same game type and have comparable scoring. 
+
 ### Table: leaderboard
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|Leaderboard row ID|-|PK|
-|player_id|integer|not null|Player ID|unique|index|
-|game_type_id|integer|not null|Gametype ID|unique|index|
+|player_id|integer|not null|Player ID|-|index|
+|game_type_id|integer|not null|Gametype ID|-|index|
 |wins|integer|not null|Win count|-|-|
 |losses|integer|not null|Loss count|-|-|
 
-### Table: permission
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|Permission ID|-|Primary Key|
-|game_id|integer|not null|Game ID|-|index|
-|key|String(255)|not null|Permission key|-|-|
-|value|String(255)|-|Permission value|-|-|
+Leaderboard used for seeing win/loss statistics for players. Each game type and player combo should have own row, if the player has participated in a game of that type. 
 
 ### Table: tournament
 
@@ -166,6 +168,8 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|Permission ID|-|Primary Key|
 |name|String|not null|-|unique|-|
+
+Defines a tournament, which a game can be linked to. 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
