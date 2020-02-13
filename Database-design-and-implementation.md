@@ -169,7 +169,7 @@ Leaderboard used for seeing win/loss statistics for players. Each game type and 
 |id|integer|-|Permission ID|-|Primary Key|
 |name|String|not null|-|unique|-|
 
-Defines a tournament, which a game can be linked to. 
+Defines a tournament, to which a game can be linked to. Used for grouping games according the clients liking. 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
