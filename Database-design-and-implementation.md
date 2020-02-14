@@ -171,6 +171,10 @@ Leaderboard used for seeing win/loss statistics for players. Each game type and 
 
 Defines a tournament, to which a game can be linked to. Used for grouping games according the clients liking. 
 
+Diagram visualizing relations:
+
+[[uploads/diagramdb.png]]
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
