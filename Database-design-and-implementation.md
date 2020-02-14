@@ -116,7 +116,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |status|integer|-|Game status|Is the game live|-| 
 |game_type_id|integer|not null|Game type ID|-|FK to game_type.id (SET NULL ON DELETE)|
 |host_id|integer|not null|Host player ID|-|FK to player.id (SET NULL ON DELETE)|
-|tournament_id|integer|not null|ID of Tournament|-|FK to tournament.id (SET NULL ON DELETE)|
+|tournament_id|integer|-|ID of Tournament|-|FK to tournament.id (SET NULL ON DELETE)|
 |game_token|String(20)|not null|Token used to modify game|-|-|
 
 The game itself, one created for each game. Defines the game and links to its settings.
