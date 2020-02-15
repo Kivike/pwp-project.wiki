@@ -149,6 +149,7 @@ Scoreboard, links to a player and game. Can be used to see all players present i
 |id|integer|not null|Game type ID|unique|PK|
 |name|String(255)|not null|Game type name|unique|-|
 |max_players|integer|-|Max player count|-|
+|min_players|integer|-|Min player count|-|
 
 Different games have different game_types. Can be used group different games together, as they were played with the same game type and have comparable scoring. 
 
