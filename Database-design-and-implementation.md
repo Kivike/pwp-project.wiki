@@ -179,7 +179,7 @@ Defines a tournament, to which a game can be linked to. Used for grouping games 
 
 Diagram visualizing relations:
 
-[[uploads/dbdiagramv2.png]]
+[[uploads/dbdiagramv3.png]]
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
