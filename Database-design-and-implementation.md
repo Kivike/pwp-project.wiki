@@ -157,8 +157,8 @@ Different games have different game_types. Can be used group different games tog
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|Leaderboard row ID|-|PK|
-|player_id|integer|not null|Player ID|-|index|
-|game_type_id|integer|not null|Gametype ID|-|index|
+|player_id|integer|not null|Player ID|-|index, FK to player.id (ON DELETE CASCADE)|
+|game_type_id|integer|not null|Gametype ID|-|index, FK to game_type.id (ON DELETE CASCADE)|
 |wins|integer|not null|Win count|-|-|
 |losses|integer|not null|Loss count|-|-|
 
