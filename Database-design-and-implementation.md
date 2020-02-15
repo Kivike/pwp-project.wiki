@@ -118,6 +118,8 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |host_id|integer|not null|Host player ID|-|FK to player.id (SET NULL ON DELETE)|
 |tournament_id|integer|-|ID of Tournament|-|FK to tournament.id (SET NULL ON DELETE)|
 |game_token|String(20)|not null|Token used to modify game|-|-|
+|created_at|DateTime|not null|Created At|-|-|
+|finished_at|DateTime|-|Finished At|-|-|
 
 The game itself, one created for each game. Defines the game and links to its settings.
 
@@ -168,6 +170,9 @@ Leaderboard used for seeing win/loss statistics for players. Each game type and 
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|Permission ID|-|Primary Key|
 |name|String|not null|-|unique|-|
+|status|integer|not null|Tournament Status|-|-|
+|created_at|DateTime||Created At|-|-|
+|finished_at|DateTime|-|Finished At|-|-|
 
 Defines a tournament, to which a game can be linked to. Used for grouping games according the clients liking. 
 
