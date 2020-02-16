@@ -315,8 +315,8 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Database design|Roope Rajala|3 h| 
+|Database implementation|Roope Rajala|1 h| 
+|Database tests|Roope Rajala|5 h| 
 |||| 
 |||| 
