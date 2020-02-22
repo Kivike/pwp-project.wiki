@@ -117,8 +117,18 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|Games|/api/games/|Games collection|
+|Game|/api/games/{game id}/|Game entity|
+|Players|/api/players/|Players collection|
+|Player|/api/players/{player name}/|Player entity|
+|Game scoreboard|/api/games/{game id}/scoreboard/|Collection of player scores for the game|
+|Player score|/api/scores/{score id}/|Player score entity|
+|Tournaments|/api/tournaments/|Tournament collection|
+|Tournament|/api/tournaments/{tournament id}/|Tournament entity|
+|Leaderboard (gametype)|/api/leaderboard/gametype/{gametype name}/|Leaderboard for a game type|
+|Leaderboard (player)|/api/leaderboard/player/{player name}/|Leaderboard for a player|
+|Gametypes|/api/gametypes/|Gametype collection|
+|Gametype|/api/gametypes/{gametype name}/|Gametype entity|
 
 
 :pencil2: *Draw here your state machine diagram*
