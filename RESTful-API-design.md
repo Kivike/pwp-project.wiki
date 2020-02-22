@@ -163,11 +163,18 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|Games|x|||x|| 
+|Game|x|x|||x|  
+|Players|x|||x||  
+|Player|x|x|||x| 
+|Game scoreboard|x|||||  
+|Player score|x|x||||  
+|Tournaments|x|||x||  
+|Tournament|x|x|||x|  
+|Leaderboard (gametype)|x|||||  
+|Leaderboard (player)|x|||||  
+|Gametypes|x|||x||  
+|Gametype|x|x|||x|  
 
 
 
