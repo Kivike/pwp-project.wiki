@@ -186,7 +186,54 @@ ___
 |Gametypes|x|||x||  
 |Gametype|x|x|||x|  
 
+Games resource  
+Get: Retrieves a list of all games  
+Post: Adds a new game  
 
+Game resource  
+Get: Retrieves information of a specific game  
+Put: Updates info of a specific game  
+Delete: Deletes a specific game  
+
+Players resource  
+Get:  Retrieves a list of all players  
+Post: Adds a new player  
+
+Player resource  
+Get: Retrieves information of a specific player  
+Put: Updates info of a specific player  
+Delete: Deletes a specific player  
+
+Game scoreboard resource  
+Get: Retrieves player scores for a specific game  
+
+Player score resource  
+Get: Gets a player's score in a game  
+Put: Updates a player's score in a game
+
+Tournaments resource  
+Get: Retrieves a list of all tournaments  
+Post: Adds a new tournament  
+
+Tournament resource  
+Get: Retrieves information of a specific tournament  
+Put: Updates info of a specific tournament  
+Delete: Deletes a specific tournament  
+
+Leaderboard (gametype) resource  
+Get: Retrieves a leaderboard for a specific gametype  
+
+Leaderboard (player) resource  
+Get: Retrieves a collection of players statistics in different gametypes  
+
+Gametypes resource  
+Get: Retrieves a list of all gametypes  
+Post: Adds a new gametype  
+
+Gametype resource  
+Get: Retrieves information of a specific gametype  
+Put: Updates info of a specific gametype  
+Delete: Deletes a specific gametype  
 
 ## API design
 
