@@ -130,8 +130,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Gametypes|/api/gametypes/|Gametype collection|
 |Gametype|/api/gametypes/{gametype name}/|Gametype entity|
 
-
-:pencil2: *Draw here your state machine diagram*
+![](https://i.gyazo.com/0bffa427666425d575807de4f38fb486.png)
 
 
 
