@@ -176,7 +176,7 @@ ___
 |Game|x|x|||x|  
 |Players|x|||x||  
 |Player|x|x|||x| 
-|Game scoreboard|x|||||  
+|Game scoreboard|x|||x||  
 |Player score|x|x||||  
 |Tournaments|x|||x||  
 |Tournament|x|x|||x|  
