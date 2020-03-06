@@ -307,6 +307,8 @@ You can get a maximum of 13.75 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
+https://gamescoreapi.docs.apiary.io
+
 
 
 ## REST conformance
