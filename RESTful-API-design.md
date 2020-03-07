@@ -328,10 +328,10 @@ Explain briefly how your API meets REST principles. Focus specially in the four 
 
 ---
 **Addressability**
-Each resource has it's own address: /api/games for game collection resource, /api/players for player collection resource etc.
+Each resource has it's own address: /api/games for game collection resource, /api/players for player collection resource etc. Address can be used to identify the resource.
 
 **Uniform interface**
-All the resources act consistently and according to normal HTTP standards. GET request fetches existing data, POST request adds new data, PUT request edits existing data, DELETE request deletes existing data. Each resources has an unique URL.
+API/server provides all the information client needs to do any actions with the API. Client does not need to know anything beforehand. URLs in the API are consistent in the way that different types of resources are accessed. Adding new resource always happens through a collection resource, which in turn is linked to an item resource.
 
 **Connectedness**
 Each resource can be accessed using links from other resources. Links can be seen in the API state diagram.
