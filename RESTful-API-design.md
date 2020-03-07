@@ -130,7 +130,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Gametypes|/api/gametypes/|Gametype collection|
 |Gametype|/api/gametypes/{gametype name}/|Gametype entity|
 
-![](https://i.gyazo.com/0bffa427666425d575807de4f38fb486.png)
+![](https://i.gyazo.com/a1b71a53bc68d9438317079648023a01.png)
 
 
 
