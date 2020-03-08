@@ -122,7 +122,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Players|/api/players/|Players collection|
 |Player|/api/players/{player name}/|Player entity|
 |Game scoreboard|/api/games/{game id}/scoreboard/|Collection of player scores for the game|
-|Player score|/api/scores/{score id}/|Player score entity|
+|Player score|/api/games/{game_id}/scoreboard/{player_id}/|Player score entity|
 |Tournaments|/api/tournaments/|Tournament collection|
 |Tournament|/api/tournaments/{tournament id}/|Tournament entity|
 |Leaderboard (gametype)|/api/leaderboard/gametype/{gametype name}/|Leaderboard for a game type|
