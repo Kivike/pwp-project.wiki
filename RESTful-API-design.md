@@ -130,7 +130,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Gametypes|/api/gametypes/|Gametype collection|
 |Gametype|/api/gametypes/{gametype name}/|Gametype entity|
 
-![](https://i.gyazo.com/231c6f422499f04cf30df8dd37c23d81.png)
+[[uploads/api_diagram.png]]
 
 
 
@@ -205,6 +205,7 @@ Delete: Deletes a specific player
 
 Game scoreboard resource  
 Get: Retrieves player scores for a specific game  
+Post: Adds a score resource for a player, effectively adding the player to the game
 
 Player score resource  
 Get: Gets a player's score in a game  
