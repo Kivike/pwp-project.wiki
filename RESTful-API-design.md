@@ -376,7 +376,7 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Resource URL table and state diagram|Roope Rajala|5 h| 
+|REST conformance|Roope Rajala|1 h| 
 |||| 
 |||| 
