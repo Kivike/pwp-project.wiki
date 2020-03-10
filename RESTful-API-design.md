@@ -118,13 +118,13 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |Game collection|/api/games/|Games collection|
-|Game|/api/games/{game id}/|Game entity|
+|Game|/api/games/{game token}/|Game entity|
 |Player collection|/api/players/|Players collection|
 |Player|/api/players/{player name}/|Player entity|
-|Game scoreboard|/api/games/{game id}/scoreboard/|Collection of player scores for the game|
-|Player score|/api/games/{game id}/scoreboard/{player name}/|Player score entity|
+|Game scoreboard|/api/games/{game token}/scoreboard/|Collection of player scores for the game|
+|Player score|/api/games/{game token}/scoreboard/{player name}/|Player score entity|
 |Tournament collection|/api/tournaments/|Tournament collection|
-|Tournament|/api/tournaments/{tournament id}/|Tournament entity|
+|Tournament|/api/tournaments/{tournament token}/|Tournament entity|
 |Leaderboard (gametype)|/api/leaderboard/gametype/{gametype name}/|Leaderboard for a game type|
 |Leaderboard (player)|/api/leaderboard/player/{player name}/|Leaderboard for a player|
 |Gametype collection|/api/gametypes/|Gametype collection|
