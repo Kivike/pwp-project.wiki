@@ -376,7 +376,7 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Resource URL table and state diagram|Roope Rajala|5 h| 
+|Resource URL table and state diagram|Roope Rajala|7 h| 
 |REST conformance|Roope Rajala|1 h| 
 |Uniform interface, hypermedia API documentation|Otto Poikajärvi|13 h| 
 |Hypermedia API documentation|Julius Hekkala|10 h| 
