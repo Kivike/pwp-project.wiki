@@ -54,7 +54,16 @@ A list of all implemented resources. Consider that not all resources that you ha
 </details>
 
 ---
-
+|  Resource name       | Resource url | Resource description |
+|:-------------------: |:------------:|:--------------------:|
+|Game collection|/api/games/|Games collection|
+|Game|/api/games/{game token}/|Game entity|
+|Player collection|/api/players/|Players collection|
+|Player|/api/players/{player name}/|Player entity|
+|Game scoreboard|/api/games/{game token}/scoreboard/|Collection of player scores for the game|
+|Player score|/api/games/{game token}/scoreboard/{player name}/|Player score entity|
+|Gametype collection|/api/gametypes/|Gametype collection|
+|Gametype|/api/gametypes/{gametype name}/|Gametype entity|
 ---
 <details>
 <summary>
