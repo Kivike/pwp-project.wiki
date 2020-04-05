@@ -211,7 +211,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Collection Resources, misc documentation|Otto Poikajärvi|11h| 
-|||| 
+|Functional resource tests, updating README|Roope Rajala|10h| 
 |||| 
 |||| 
 
