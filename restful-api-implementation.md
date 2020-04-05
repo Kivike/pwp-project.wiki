@@ -54,16 +54,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 </details>
 
 ---
-|  Resource name       | Resource url | Resource description | GET | PUT | PATCH | POST | DELETE |
-|:-------------------: |:------------:|:--------------------:|:---:|:---:|:---:|:---:|:---:|
-|Game collection|/api/games/|Games collection|x|||x||
-|Game|/api/games/{game token}/|Game entity|x|x|||x|
-|Player collection|/api/players/|Players collection|x|||x||
-|Player|/api/players/{player name}/|Player entity|x|x|||x|
-|Game scoreboard|/api/games/{game token}/scoreboard/|Collection of player scores for the game|x|||x||
-|Player score|/api/games/{game token}/scoreboard/{player name}/|Player score entity|x|x||||
-|Gametype collection|/api/gametypes/|Gametype collection|x|||x||
-|Gametype|/api/gametypes/{gametype name}/|Gametype entity|x|x|||x|
+
 ---
 <details>
 <summary>
@@ -84,6 +75,17 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: *Write here your text*
+
+|  Resource name       | Resource url | Resource description | GET | PUT | PATCH | POST | DELETE |
+|:-------------------: |:------------:|:--------------------:|:---:|:---:|:---:|:---:|:---:|
+|Game collection|/api/games/|Games collection|x|||x||
+|Game|/api/games/{game token}/|Game entity|x|x|||x|
+|Player collection|/api/players/|Players collection|x|||x||
+|Player|/api/players/{player name}/|Player entity|x|x|||x|
+|Game scoreboard|/api/games/{game token}/scoreboard/|Collection of player scores for the game|x|||x||
+|Player score|/api/games/{game token}/scoreboard/{player name}/|Player score entity|x|x||||
+|Gametype collection|/api/gametypes/|Gametype collection|x|||x||
+|Gametype|/api/gametypes/{gametype name}/|Gametype entity|x|x|||x|
 
 
 
@@ -210,9 +212,9 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Collection Resources, misc documentation|Otto Poikajärvi|11h| 
+|Collection Resources, misc documentation, misc tests|Otto Poikajärvi|13h| 
 |Functional resource tests, updating README, resource table|Roope Rajala|10h| 
-|||| 
+|Item resources, resource method structure, misc tasks|Julius Hekkala|15h| 
 |||| 
 
 
