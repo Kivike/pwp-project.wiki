@@ -168,7 +168,11 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+Main menu of client:
+
+[[uploads/client_index.png]]
+
+
 
 ### Screen workflow
 
