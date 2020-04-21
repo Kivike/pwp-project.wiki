@@ -77,6 +77,21 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+The client is a browser based interface for GameScore API. It enables the user record their gaming sessions to the API's database, providing a more interaction friendly wrapper for API requests. Games, players, gametypes and scores shown by the client are all provided by the api. Adding new items or modifying existing ones also works through the API.
+
+The client uses the following functionality from the API.
+
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|Games|x|||x|| 
+|Game|x|x||||  
+|Players|x|||x||  
+|Player|x||||x| 
+|Game scoreboard|x|||x||  
+|Player score|x|x||||  
+|Gametypes|x|||x||  
+|Gametype|x|||||
+
 ### Functional requirements
 
 ---
