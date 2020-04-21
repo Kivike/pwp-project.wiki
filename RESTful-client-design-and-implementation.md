@@ -168,10 +168,21 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-Main menu of client:
+Main menu of client
 
 [[uploads/client_index.png]]
 
+Interface for inspecting a specific game
+
+[[uploads/client_game1.png]]
+
+Screen for adding a new game
+
+[[uploads/client_newgame.png]]
+
+Screen showing player functionalities
+
+[[uploads/client_players.png]]
 
 
 ### Screen workflow
