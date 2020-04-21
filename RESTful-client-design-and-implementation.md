@@ -220,7 +220,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+[[uploads/workflowclient.png]]
 
 ## Client implementation
 
