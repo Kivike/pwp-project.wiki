@@ -88,7 +88,7 @@ The client uses the following functionality from the API.
 |Players|x|||x||  
 |Player|x||||x| 
 |Game scoreboard|x|||x||  
-|Player score|x|x||||  
+|Player score|x|x|||x|  
 |Gametypes|x|||x||  
 |Gametype|x|||||
 
@@ -299,8 +299,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Implement web client|Roope Rajala|15 h| 
+|Set up demo|Roope Rajala|3 h| 
 |||| 
 |||| 
 |||| 
