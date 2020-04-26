@@ -333,6 +333,6 @@ All players
 |:------: |:----------:|:----------------:|
 |Implement web client|Roope Rajala|15 h| 
 |Set up demo|Roope Rajala|3 h| 
-|||| 
+|Client design, use case diagram, documentation, some fixes|Julius Hekkala|7 h| 
 |||| 
 |||| 
