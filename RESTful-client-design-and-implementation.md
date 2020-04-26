@@ -309,7 +309,24 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+Screenshots of the final version of the client:
+
+Main menu 
+
+[[uploads/client_index_screenshot.png]]
+
+Specific game
+
+[[uploads/client_game_screenshot.png]]
+
+Add a new game
+
+[[uploads/client_newgame_screenshot.png]]
+
+All players
+
+[[uploads/client_players_screenshot.png]]
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
