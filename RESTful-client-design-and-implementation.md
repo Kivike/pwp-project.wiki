@@ -88,7 +88,7 @@ The client uses the following functionality from the API.
 |Players|x|||x||  
 |Player|x||||x| 
 |Game scoreboard|x|||x||  
-|Player score|x|x||||  
+|Player score|x|x|||x|  
 |Gametypes|x|||x||  
 |Gametype|x|||||
 
