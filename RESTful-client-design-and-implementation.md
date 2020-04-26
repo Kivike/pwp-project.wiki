@@ -129,6 +129,21 @@ You can get a maximum of 2.0 points in this section:
 
 [[uploads/client_usecase.png]]
 
+__Creating a new game:__ 
+
+The user wants to create a new game, so first the client needs to get the gametype collection from the API. If the user wishes to create a new gametype, the client sends a POST request to the gametype collection with the information provided by the user. The client sends a POST request to Game collection to create the game, and then retrieves the created Game, as well as all the players so they can be added to the game and the game scoreboard for showing/editing scores.
+
+__Adding a player to the game:__
+
+The user wants to add a player to an existing game. The client retrieves the Game from the API, as well as all the players and the Game scoreboard. From all the players, the user can decide who to add to the game. Client sends a POST request to the Game scoreboard to create a new Player score instance for that game.
+
+__Creating a new player:__
+
+The user wants to create a new player. That happens by the client sending a POST request to the Player collection.
+
+__Editing scores in a game:__
+
+The client has to retrieve the Game resource, Player collection and the Game scoreboard. User edits the scores in the scoreboard of the client and then the client sends PUT requests to Player score resources in order to edit the scores.
 
 
 ## Client design
