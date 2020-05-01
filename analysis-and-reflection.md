@@ -156,6 +156,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+We ran into some problems with the project layout. We did not initially think about circular imports or other similar factors, and thus difficulties eventually arose when trying to get to project to run. This lead to some bandaid fixes that most likely are not optimal. 
+
 
 
 ## Comments about the course
