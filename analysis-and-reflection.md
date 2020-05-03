@@ -196,7 +196,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
-
+It should be easier to modify earlier parts of the course work. E.g. changes in database during the API implementation phase can lead to rewrites of DB deadline. This discourages doing proper documentation to earlier deadlines, as some of that work can go to waste.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
