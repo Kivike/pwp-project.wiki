@@ -206,6 +206,6 @@ Deadlines were split nicely, and they never felt like pushing for too much, as l
 |:------: |:----------:|:----------------:|
 |Small overall fixes|Otto Poikajärvi|1h| 
 |Analysis and reflection|Otto Poikajärvi|1,5h| 
-|||| 
+|Analysis and reflection|Roope Rajala|1,5h| 
 |||| 
 |||| 
