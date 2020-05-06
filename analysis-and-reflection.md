@@ -116,7 +116,7 @@ Discuss in this section the things that you would have done differently if you s
 
 If we started this project now, we would in the beginning create resources a bit less ambitiously, and just focus on realising the main functionalities. Perhaps choosing certain game and focusing on it would have been more meaningful.
 
-Another major thing is that greater focus on reading and writing of documentation can easily save time. More thorough reading of lovelace would have revealed instructions for unit test set up. Rather we did it ourselves, and with different testing framework. The latter did not slow us down much, as the part was written by someone with professional experience on similar test framework.
+Another major thing is that greater focus on reading and writing of documentation can easily save time. More thorough reading of lovelace would have revealed instructions for unit test set up. Rather we did it ourselves, and with different testing framework. The latter did not slow us down much, as the part was written by someone with professional experience on similar test framework. Also, documentation written by us was very useful. Fixing minor issues in it that were found along reading would have been beneficial.
 
 ## Comments about the project
 
@@ -196,6 +196,10 @@ Make sincere comments about the course. How this course could be improved? What 
 It should be easier to modify earlier parts of the course work. E.g. changes in database during the API implementation phase can lead to rewrites of DB deadline. This discourages doing proper documentation to earlier deadlines, as some of that work can go to waste.
 
 Course was very useful and educational, even if it demanded a bit more work than many other courses. The exercises supported the project work and learning well. 
+
+-
+
+Deadlines were split nicely, and they never felt like pushing for too much, as long as things weren't left for the last minute. Even a programmer who is experienced in many of the touched areas learned a lot from having to design all the areas of a web application.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
