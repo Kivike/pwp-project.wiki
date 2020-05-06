@@ -76,8 +76,6 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
-
 Support for different types of game data could be added. Current implementation only supports pure scores, in the future it could handle data such as chess piece positions or D&D character stats. This would allow the system to be used in a wider variety of different games. Games with complex statistics might require specialized clients, that can parse the more complex JSONs sent by the API. API could perhaps accept game data of arbitrary format, and trust that the client knows how to handle it.
 
 
@@ -115,8 +113,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-
-:pencil2: *Write here your text*
+If we started this project, we would in the beginning create resources a bit less ambitiously, and just focus on realising the main functionalities.
 
 
 
@@ -155,9 +152,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
-
 We ran into some problems with the project layout. We did not initially think about circular imports or other similar factors, and thus difficulties eventually arose when trying to get to project to run. This lead to some bandaid fixes that most likely are not optimal. 
+
+Overall the project went very well, and cooperation between group members was fluid. 
 
 
 
@@ -195,8 +192,9 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
 It should be easier to modify earlier parts of the course work. E.g. changes in database during the API implementation phase can lead to rewrites of DB deadline. This discourages doing proper documentation to earlier deadlines, as some of that work can go to waste.
+
+Course was very useful and educational, even if it demanded a bit more work than many other courses. The exercises supported the project work and learning well. 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
