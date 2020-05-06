@@ -78,6 +78,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 Support for different types of game data could be added. Current implementation only supports pure scores, in the future it could handle data such as chess piece positions or D&D character stats. This would allow the system to be used in a wider variety of different games. Games with complex statistics might require specialized clients, that can parse the more complex JSONs sent by the API. API could perhaps accept game data of arbitrary format, and trust that the client knows how to handle it.
 
+The resources initially planned, tournaments and leaderboards would naturally be in the list of new features. Most importantly the future work should be focused with certain types of games in mind, and choose whatever helps them improve the most. Not all games would utilize tournaments for example, so implementing them could be wasteful.
 
 ## Lessons learnt
 
