@@ -199,8 +199,8 @@ Course was very useful and educational, even if it demanded a bit more work than
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Small overall fixes|Otto Poikajärvi|1h| 
+|Analysis and reflection|Otto Poikajärvi|1h| 
 |||| 
 |||| 
 |||| 
