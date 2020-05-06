@@ -113,7 +113,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-If we started this project, we would in the beginning create resources a bit less ambitiously, and just focus on realising the main functionalities.
+If we started this project now, we would in the beginning create resources a bit less ambitiously, and just focus on realising the main functionalities. 
 
 
 
