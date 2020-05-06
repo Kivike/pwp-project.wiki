@@ -114,9 +114,9 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-If we started this project now, we would in the beginning create resources a bit less ambitiously, and just focus on realising the main functionalities. 
+If we started this project now, we would in the beginning create resources a bit less ambitiously, and just focus on realising the main functionalities. Perhaps choosing certain game and focusing on it would have been more meaningful.
 
-
+Another major thing is that greater focus on reading and writing of documentation can easily save time. More thorough reading of lovelace would have revealed instructions for unit test set up. Rather we did it ourselves, and with different testing framework. The latter did not slow us down much, as the part was written by someone with professional experience on similar test framework.
 
 ## Comments about the project
 
