@@ -197,8 +197,6 @@ It should be easier to modify earlier parts of the course work. E.g. changes in 
 
 Course was very useful and educational, even if it demanded a bit more work than many other courses. The exercises supported the project work and learning well. 
 
--
-
 Deadlines were split nicely, and they never felt like pushing for too much, as long as things weren't left for the last minute. Even a programmer who is experienced in many of the touched areas learned a lot from having to design all the areas of a web application.
 
 ## Resources allocation
@@ -207,5 +205,5 @@ Deadlines were split nicely, and they never felt like pushing for too much, as l
 |Small overall fixes|Otto Poikajärvi|1h| 
 |Analysis and reflection|Otto Poikajärvi|1,5h| 
 |Analysis and reflection|Roope Rajala|1,5h| 
-|||| 
+|Small fixes, analysis and reflection|Julius Hekkala|2h| 
 |||| 
